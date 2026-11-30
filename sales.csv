@@ -1,0 +1,9 @@
+Product,Category,Region,Units,Unit_Price
+Laptop,Electronics,North,5,55000
+Mouse,Accessories,South,20,500
+Keyboard,Accessories,East,15,1200
+Monitor,Electronics,West,7,12000
+Laptop,Electronics,South,3,55000
+Mouse,Accessories,North,12,500
+Printer,Electronics,East,4,8500
+Headphones,Accessories,West,10,1800
